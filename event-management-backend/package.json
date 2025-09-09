@@ -1,0 +1,15 @@
+{
+  "name": "event-management-backend",
+  "version": "1.0.0",
+  "description": "Event Management System Backend API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": ["event", "management", "api", "nodejs"],
+  "author": "Your Name",
+  "license": "MIT"
+}
